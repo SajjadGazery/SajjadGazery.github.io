@@ -1,7 +1,4 @@
-<h1 align="center">Sajjad Gazeri</h1>
-<p align="center"><b>Frontend Lead | Vue.js &amp; React.js Specialist</b><br>Tehran, Iran</p>
-<p align="center"><a href="mailto:sajjad78kazery@gmail.com"><img src="https://img.shields.io/badge/Email-sajjad78kazery@gmail.com-0B7A5E?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a></p>
-
+<h1 align="center">Sajjad Gazeri</h1> <p align="center"><b>Frontend Lead | Vue.js &amp; React.js Specialist</b><br>Tehran, Iran</p> <p align="center"><a href="mailto:sajjad78kazery@gmail.com"><img src="https://img.shields.io/badge/Email-sajjad78kazery@gmail.com-0B7A5E?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a> <a href="https://sajjadgazery.github.io/"><img src="https://img.shields.io/badge/Portfolio-sajjadgazery.github.io-101827?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio website"></a></p>
 ---
 
 ## About
@@ -9,6 +6,7 @@
 Frontend Lead with 7+ years of experience designing and delivering scalable, high-performance web applications using Vue.js & Nuxt.js - React.js & Next.js.
 
 Proven track record in leading frontend teams, architecting complex systems, and optimizing performance for large-scale platforms, including fintech and healthcare solutions. Experienced in migrating legacy systems to modern architectures and delivering production-grade applications with strong focus on performance, maintainability, and user experience.
+
 
 ## Tech stack
 
