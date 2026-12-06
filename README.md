@@ -1,5 +1,4 @@
 <h1 align="center">Sajjad Gazeri</h1> <p align="center"><b>Frontend Lead | Vue.js &amp; React.js Specialist</b><br>Tehran, Iran</p> <p align="center"><a href="mailto:sajjad78kazery@gmail.com"><img src="https://img.shields.io/badge/Email-sajjad78kazery@gmail.com-0B7A5E?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a> <a href="https://sajjadgazery.github.io/"><img src="https://img.shields.io/badge/Portfolio-sajjadgazery.github.io-101827?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio website"></a></p>
----
 
 ## About
 
