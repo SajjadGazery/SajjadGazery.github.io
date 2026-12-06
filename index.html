@@ -1,492 +1,591 @@
-<html lang="fa">
+<!doctype html>
+<html lang="en">
 <head>
-    <title>سجاد گازری - Sajjad Gazery</title>
     <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="برنامه نویس وب - فرانت اند دولوپر - vue js developer - typescript - vuex - nuxt js - javascript - ناکست - جاوا اسکریپت - "/>
-    <meta name="google-site-verification" content="T7FyR6xK5mrPbmkhXNNjh7roPyP8Dh8rga0QmCFn-V8" />
-    <link rel="stylesheet" type="text/css" href="asset/saved/bootstrap.min.css">
-    <link rel="stylesheet" type="text/css" href="https://netita.ir/html/mike/css/font-awesome.min.css">
-    <link rel="stylesheet" type="text/css" href="asset/saved/style.css?v=123">
-    <link rel="icon" type="image/png" href="asset/icon.png">
-    <link rel="stylesheet" type="text/css" href="asset/saved/rtl.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css"/>
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>سجاد گازری, Sajjad Gazeri, Frontend Lead (Vue.js & React.js)</title>
+    <meta name="description"
+          content="Frontend Lead with 7+ years building scalable web apps with Vue.js, Nuxt.js, React.js and Next.js for fintech and healthcare.">
+    <meta property="og:title" content="Sajjad Gazeri, Frontend Lead">
+    <meta property="og:description" content="Vue.js & React.js specialist. Fintech, healthcare, mobile with Capacitor.">
+    <link rel="icon"
+          href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230B7A5E'/%3E%3Cpath d='M14 44l12-14 9 8 15-20' fill='none' stroke='white' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=IBM+Plex+Sans:wght@400;500;600&display=swap"
+          rel="stylesheet">
+    <style>
+        :root {
+            --paper: #F5F8F6;
+            --grid: #DCE6E0;
+            --ink: #0F1B2D;
+            --mute: #4D5F58;
+            --lead: #0B7A5E;
+            --dev: #6F817A;
+            --lab: 200px;
+            color-scheme: light
+        }
+
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --paper: #0E1613;
+                --grid: #1D2A25;
+                --ink: #E6EEE9;
+                --mute: #9FB0A9;
+                --lead: #3FCB98;
+                --dev: #7F918A;
+                color-scheme: dark
+            }
+        }
+
+        * {
+            box-sizing: border-box
+        }
+
+        html {
+            scroll-behavior: smooth
+        }
+
+        body {
+            margin: 0;
+            background: var(--paper);
+            color: var(--ink);
+            font: 400 1rem/1.6 "IBM Plex Sans", system-ui, sans-serif;
+            background-image: linear-gradient(var(--grid) 1px, transparent 1px), linear-gradient(90deg, var(--grid) 1px, transparent 1px);
+            background-size: 32px 32px;
+            background-attachment: fixed
+        }
+
+        main {
+            max-width: 1120px;
+            margin: 0 auto;
+            padding: clamp(1.5rem, 5vw, 4rem) clamp(1rem, 4vw, 2rem) 4rem
+        }
+
+        a {
+            color: var(--lead);
+            text-underline-offset: 3px
+        }
+
+        a:focus-visible {
+            outline: 3px solid var(--lead);
+            outline-offset: 3px
+        }
+
+        h1, h2, h3 {
+            font-family: "Bricolage Grotesque", system-ui, sans-serif;
+            margin: 0;
+            line-height: 1.05
+        }
+
+        h1 {
+            font-weight: 800;
+            font-size: clamp(3.4rem, 13vw, 9.5rem);
+            letter-spacing: -.045em
+        }
+
+        .hero {
+            background: var(--paper);
+            padding-bottom: 1.5rem
+        }
+
+        .role {
+            font: 500 clamp(1.2rem, 2.6vw, 1.7rem)/1.3 "Bricolage Grotesque", sans-serif;
+            margin: 1.2rem 0 1rem
+        }
+
+        .sum {
+            max-width: 68ch;
+            color: var(--mute)
+        }
+
+        .sum p {
+            margin: .6rem 0
+        }
+
+        .contact {
+            display: flex;
+            flex-wrap: wrap;
+            gap: .4rem 2rem;
+            margin: 1.4rem 0 0;
+            padding: 0;
+            list-style: none;
+            font-weight: 500
+        }
+
+        .cv {
+            display: inline-block;
+            margin-top: 1.4rem;
+            padding: .65rem 1.1rem;
+            background: var(--ink);
+            color: var(--paper);
+            border-radius: 6px;
+            font-weight: 600;
+            text-decoration: none
+        }
+
+        .gantt {
+            position: relative;
+            margin: 2.5rem 0 1rem;
+            background: var(--paper);
+            border: 1px solid var(--grid);
+            padding: 1rem 1rem .6rem
+        }
+
+        .gantt ol {
+            list-style: none;
+            margin: 0;
+            padding: 1.6rem 0 0;
+            position: relative
+        }
+
+        .lines {
+            position: absolute;
+            inset: 0 0 0 var(--lab);
+            pointer-events: none
+        }
+
+        .lines i {
+            position: absolute;
+            top: 0;
+            bottom: 0;
+            border-left: 1px solid var(--grid)
+        }
+
+        .lines b {
+            position: absolute;
+            top: 0;
+            left: 6px;
+            font: 500 .78rem "IBM Plex Sans";
+            color: var(--mute)
+        }
+
+        .gantt li {
+            display: grid;
+            grid-template-columns:var(--lab) 1fr;
+            align-items: center;
+            padding: .38rem 0;
+            position: relative
+        }
+
+        .lab {
+            display: flex;
+            flex-direction: column;
+            font-size: .82rem;
+            line-height: 1.25;
+            color: var(--mute);
+            padding-right: 1rem
+        }
+
+        .lab strong {
+            color: var(--ink);
+            font-size: .95rem
+        }
+
+        .track {
+            position: relative;
+            height: 22px;
+            animation: wipe .9s cubic-bezier(.2, .7, .2, 1) var(--d) both
+        }
+
+        .track u {
+            position: absolute;
+            top: 0;
+            bottom: 0;
+            margin-left: 1px;
+            background: var(--dev);
+            border-radius: 3px;
+            text-decoration: none
+        }
+
+        .track u.l {
+            background: var(--lead)
+        }
+
+        .track u.p {
+            background: repeating-linear-gradient(135deg, var(--dev) 0 4px, transparent 4px 8px);
+            box-shadow: inset 0 0 0 1.5px var(--dev)
+        }
+
+        .track u.l.p {
+            background: repeating-linear-gradient(135deg, var(--lead) 0 4px, transparent 4px 8px);
+            box-shadow: inset 0 0 0 1.5px var(--lead)
+        }
+
+        .track u.now {
+            border-radius: 3px 0 0 3px;
+            clip-path: polygon(0 0, calc(100% - 12px) 0, 100% 50%, calc(100% - 12px) 100%, 0 100%)
+        }
+
+        .legend {
+            display: flex;
+            flex-wrap: wrap;
+            gap: .3rem 1.4rem;
+            margin: .9rem 0 .3rem;
+            padding-left: var(--lab);
+            font-size: .82rem;
+            color: var(--mute)
+        }
+
+        .legend span:before {
+            content: "";
+            display: inline-block;
+            width: 22px;
+            height: 10px;
+            margin-right: .4rem;
+            border-radius: 2px;
+            background: var(--dev)
+        }
+
+        .legend .l:before {
+            background: var(--lead)
+        }
+
+        .legend .p:before {
+            background: repeating-linear-gradient(135deg, var(--dev) 0 3px, transparent 3px 6px);
+            box-shadow: inset 0 0 0 1px var(--dev)
+        }
+
+        @keyframes wipe {
+            from {
+                clip-path: inset(0 100% 0 0)
+            }
+            to {
+                clip-path: inset(0 0 0 0)
+            }
+        }
+
+        section {
+            display: grid;
+            grid-template-columns:var(--lab) 1fr;
+            gap: 0 2rem;
+            margin-top: 3.2rem;
+            padding: 1.6rem 1.2rem 1.8rem;
+            background: var(--paper);
+            border-top: 2px solid var(--ink)
+        }
+
+        h2 {
+            font-size: 1.7rem;
+            font-weight: 800;
+            letter-spacing: -.02em
+        }
+
+        article {
+            margin-bottom: 1.8rem
+        }
+
+        article:last-child {
+            margin-bottom: 0
+        }
+
+        article header {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: .2rem 1rem;
+            align-items: baseline
+        }
+
+        h3 {
+            font-size: 1.2rem;
+            font-weight: 800;
+            letter-spacing: -.01em
+        }
+
+        time {
+            color: var(--mute);
+            font-size: .9rem;
+            font-variant-numeric: tabular-nums
+        }
+
+        .co {
+            margin: .2rem 0 .5rem;
+            color: var(--mute)
+        }
+
+        .co span {
+            margin-left: .9rem;
+            padding-left: .9rem;
+            border-left: 1px solid var(--dev);
+            font-size: .9rem
+        }
+
+        article ul {
+            margin: 0;
+            padding-left: 1.1rem;
+            max-width: 72ch
+        }
+
+        article li {
+            margin: .25rem 0
+        }
+
+        article li::marker {
+            color: var(--lead)
+        }
+
+        dl {
+            display: grid;
+            grid-template-columns:150px 1fr;
+            gap: .6rem 1.4rem;
+            margin: 0
+        }
+
+        dt {
+            font-weight: 600
+        }
+
+        dd {
+            margin: 0;
+            color: var(--mute)
+        }
+
+        .projects {
+            display: grid;
+            grid-template-columns:repeat(auto-fit, minmax(260px, 1fr));
+            gap: 1.6rem 2rem
+        }
+
+        .projects article {
+            margin: 0
+        }
+
+        .projects p {
+            margin: .3rem 0
+        }
+
+        .tech {
+            color: var(--lead);
+            font-weight: 500;
+            font-size: .9rem
+        }
+
+        footer {
+            margin-top: 2rem;
+            color: var(--mute);
+            font-size: .85rem
+        }
+
+        @media (max-width: 760px) {
+            :root {
+                --lab: 0px
+            }
+
+            .lines, .legend {
+                display: none
+            }
+
+            .gantt li {
+                grid-template-columns:1fr
+            }
+
+            .lab {
+                flex-direction: row;
+                gap: .5rem;
+                align-items: baseline;
+                margin-bottom: .2rem
+            }
+
+            .gantt ol {
+                padding-top: 0
+            }
+
+            section {
+                grid-template-columns:1fr
+            }
+
+            h2 {
+                margin-bottom: 1.2rem
+            }
+
+            dl {
+                grid-template-columns:1fr;
+                gap: 0
+            }
+
+            dd {
+                margin-bottom: .8rem
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            .track {
+                animation: none
+            }
+
+            html {
+                scroll-behavior: auto
+            }
+        }
+    </style>
 </head>
-<body style="overflow: visible;">
-
-<div id="preloader" style="display: none;">
-    <div id="status" style="display: none;">&nbsp;</div>
-</div>
-
-<section class="content">
-    <div class="container content-container">
-        <div class="row">
-            <div class="col-md-5 col-sm-12 clearfix pad-ex left-section">
-
-                <div class="main-profile wrapper clearfix blur">
-                    <img alt="" class="img-circle pro-img" src="/SG.jpg">
-                    <div class="text-wrapper">
-                        <h1>سجاد گازری</h1>
-                        <h4> برنامه نویس وب</h4>
-<!--                         <p>برنامه‌نویس هیچوقت تنها نیست.
-                            <br>
-                            زندگی او در برنامه‌هایش خلاصه شده است.</p>
- -->
-                        <ul class="social_list">
-                            <li><a href="https://www.instagram.com/sajjadgazery.78/"><span class="fab fa-instagram"></span></a></li>
-                            <li><a href="https://wa.me/+989152212942"><span class="fab fa-whatsapp"></span></a></li>
-                            <li><a href="https://t.me/SajjadGazery"><span class="fab fa-telegram"></span></a></li>
-                            <li><a href="https://www.linkedin.com/in/sajjadgazery"><span class="fab fa-linkedin"></span></a></li>
-                        </ul>
-                        <a href="jobvision.ir/cv/sajjad-gazery-141511">
-                            <span class="btn_download">دانلود رزومه</span>
-                        </a>
-                    </div>
-                </div>
-
-
-                <ul class="side-menu nav nav-tabs clearfix">
-                    <li class="active"><a class="blur" data-toggle="tab" href="#home"><i class="fa fa-file-text"
-                                                                                   aria-hidden="true"></i><span>درباره من</span></a>
+<body>
+<main>
+    <div class="hero"><h1>Sajjad<br>Gazeri</h1>
+        <p class="role">Frontend Lead, Vue.js &amp; React.js Specialist</p>
+        <div class="sum"><p>Frontend Lead with 7+ years of experience designing and delivering scalable,
+            high-performance web applications using Vue.js &amp; Nuxt.js - React.js &amp; Next.js.</p>
+            <p>Proven track record in leading frontend teams, architecting complex systems, and optimizing performance
+                for large-scale platforms, including fintech and healthcare solutions. Experienced in migrating legacy
+                systems to modern architectures and delivering production-grade applications with strong focus on
+                performance, maintainability, and user experience.</p></div>
+        <ul class="contact">
+            <li><a href="mailto:sajjad78kazery@gmail.com">sajjad78kazery@gmail.com</a></li>
+            <li><a href="tel:+989395633423">+98 939 563 3423</a></li>
+            <li>Tehran, Iran</li>
+        </ul>
+        <a class="cv" href="./SajjadGazeri_CV.pdf" download>Download CV</a></div>
+    <section id="experience"><h2>Experience</h2>
+        <div>
+            <article>
+                <header><h3>Frontend Team Lead</h3>
+                    <time>Apr 2024 – Present</time>
+                </header>
+                <p class="co">Sarmayex, Tehran, Iran</p>
+                <ul>
+                    <li>Joined as Senior Frontend Developer (Apr 2024) and promoted to Frontend Team Lead (May 2025).
                     </li>
-                    <li class=""><a class="blur" data-toggle="tab" href="#resume"><i class="fa fa-user"
-                                                                                     aria-hidden="true"></i><span>رزومه</span></a>
+                    <li>Leading a team of frontend developers in developing and maintaining the company’s main trading
+                        platform.
                     </li>
-                    <li class=""><a class="blur" data-toggle="tab" href="#portfo"><i class="fa fa-th-large"
-                                                                                     aria-hidden="true"></i><span>نمونه کار ها</span></a>
+                    <li>Spearheaded the complete migration of administrative panels, user dashboards, and professional
+                        trading sections from Nuxt 2 to Nuxt 3, resulting in improved performance and developer
+                        productivity.
                     </li>
-                    <li class=""><a class="blur" data-toggle="tab" href="#blog"><i class="fa fa-newspaper-o"
-                                                                                         aria-hidden="true"></i><span>مهارت ها</span></a>
-                    </li>
-                    <li class=""><a class="blur" data-toggle="tab" href="#contact"><i class="fa fa fa-database"
-                                                                                      aria-hidden="true"></i><span>تماس با من</span></a>
-                    </li>
+                    <li>Developed advanced trading interfaces and administrative dashboards.</li>
+                    <li>Integrated complex APIs for real-time financial data and transactions.</li>
+                    <li>Improved UI performance and responsiveness across multiple modules.</li>
                 </ul>
-
-            </div>
-            <div class="col-md-7 col-sm-12 pad-0">
-                <div class="details-wrapper">
-                    <div class="tab-content pad-ex">
-                        <div id="home" class="tab-pane fade mCustomScrollbar _mCS_1 mCS-dir-rtl mCS_no_scrollbar active in"
-                             data-mcs-theme="dark" style="">
-                            <div id="mCSB_1" class="mCustomScrollBox mCS-dark mCSB_vertical mCSB_inside"
-                                 tabindex="0">
-                                <div id="mCSB_1_container" class="mCSB_container mCS_y_hidden mCS_no_scrollbar_y"
-                                     style="position: relative; top: 0px; left: 0px;" dir="rtl">
-                                    <div class="about-us main-container">
-                                        <div class="details-row row-m-bttom">
-                                            <h3 class="row-heading">درباره من</h3>
-                                            <p class="description">والاترین چیز در این دنیا آن است که بدانی چگونه متعلق
-                                                به خودت باشی.</p>
-                                            <ul class="abt-focus">
-                                                <li><span
-                                                        class="st-line">نام و نام خانوادگی :</span><span>سجاد گازری</span>
-                                                </li>
-                                                <li><span class="st-line">تاریخ تولد :</span><span>25 مرداد 1378 </span>
-                                                </li>
-                                                <li><span class="st-line"> وضعیت تاهل :</span><span>مجرد</span></li>
-                                                <li><span class="st-line"> علاقمندی :</span><span>حوزه نرم افزار و برنامه نویسی</span>
-                                                </li>
-                                                <li><span class="st-line"> آدرس :</span><span>ایران ، البرز</span></li>
-                                                <li><span class="st-line">ایمیل :</span><span>sajjad78kazery@gmail.com</span>
-                                                </li>
-                                                <li><span class="st-line">تلفن :</span><span>09395633423</span></li>
-                                            </ul>
-                                            <p style="
-                                            color: white;
-    border-top: 1px solid;
-    padding-top: 15px;
-    margin-top: 15px;
-    line-height: 25px;
-    font-weight: 200;
-">
-                                                برنامه نویس وب هستم
-                                           
-                                            </p>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div id="mCSB_1_scrollbar_vertical"
-                                     class="mCSB_scrollTools mCSB_1_scrollbar mCS-dark mCSB_scrollTools_vertical"
-                                     style="display: none;">
-                                    <div class="mCSB_draggerContainer">
-                                        <div id="mCSB_1_dragger_vertical" class="mCSB_dragger"
-                                             style="position: absolute; min-height: 30px; display: block; height: 176px; top: 0px;">
-                                            <div class="mCSB_dragger_bar" style="line-height: 30px;"></div>
-                                        </div>
-                                        <div class="mCSB_draggerRail"></div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-
-
-                        <div id="resume" class="tab-pane fade mCustomScrollbar _mCS_2 mCS-dir-rtl mCS_no_scrollbar"
-                             data-mcs-theme="dark" style="">
-                            <div id="mCSB_2" class="mCustomScrollBox mCS-dark mCSB_vertical mCSB_inside"
-                                 tabindex="0">
-                                <div id="mCSB_2_container" class="mCSB_container mCS_y_hidden mCS_no_scrollbar_y"
-                                     style="position: relative; top: 0px; left: 0px;" dir="rtl">
-                                    <div class="resume main-container">
-                                        <div class="details-row row-m-bttom">
-                                            <h3 class="row-heading">تجربیات</h3>
-                                            <ul class="event-list  clearfix">
-                                               <li class="event">
-                                                    <h5>توسعه دهنده فرانت</h5>
-                                                    <h6>مدیریت منابع انسانی - سنجمان</h6>
-                                                    <div class="date">
-                                                        از اسفند 1400 تا کنون
-                                                    </div>
-                                                </li>
-                                                <li class="event">
-                                                    <h5>توسعه دهنده فرانت</h5>
-                                                    <h6>شرکت فناوری و مدیریت روز ایرانیان</h6>
-                                                    <div class="date">
-                                                        از مرداد 1400 تا کنون
-                                                    </div>
-                                                </li>
-                                                <li class="event">
-                                                    <h5>توسعه دهنده فرانت</h5>
-                                                    <h6>شرکت مهندسی نرم افزار آرکا</h6>
-                                                    <div class="date">
-                                                        از دی 1398 تا تیر 1400
-                                                    </div>
-                                                </li>
-                                            </ul>
-                                        </div>
-                                        <div class="details-row row-m-bttom">
-                                            <h3 class="row-heading">تحصیلات</h3>
-                                            <ul class="event-list  clearfix">
-                                                     <li class="event">
-                                                    <h5>کارشناسی ارشد مهندسی نرم افزار</h5>
-                                                    <h6>دانشگاه پیام نور - تهران</h6>
-                                                    <div class="date">
-                                                        1401 تا کنون
-                                                    </div>
-                                                </li>
-                                                <li class="event">
-                                                    <h5>کارشناسی مهندسی کامپیوتر - نرم افزار</h5>
-                                                    <h6>دانشگاه تربت حیدریه</h6>
-                                                    <div class="date">
-                                                        از 1397 تا 1400
-                                                    </div>
-                                                </li>
-                                            </ul>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div id="mCSB_2_scrollbar_vertical"
-                                     class="mCSB_scrollTools mCSB_2_scrollbar mCS-dark mCSB_scrollTools_vertical"
-                                     style="display: none;">
-                                    <div class="mCSB_draggerContainer">
-                                        <div id="mCSB_2_dragger_vertical" class="mCSB_dragger"
-                                             style="position: absolute; min-height: 30px; top: 0px; display: block; height: 209px;">
-                                            <div class="mCSB_dragger_bar" style="line-height: 30px;"></div>
-                                        </div>
-                                        <div class="mCSB_draggerRail"></div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-
-
-                        <div id="portfo" class="tab-pane fade mCustomScrollbar _mCS_3 mCS-dir-rtl mCS_no_scrollbar"
-                             style="">
-                            <div class="mCSB_container mCS_y_hidden mCS_no_scrollbar_y"
-                                 style="position: relative; top: 0px; left: 0px;" dir="rtl">
-                                <div class="resume main-container">
-                                    <div class="details-row row-m-bttom">
-                                        <h3 class="row-heading">نمونه کارها</h3>
-                                        <ul class="event-list portfolio-list clearfix">
-                                            <li class="event">
-                                                <div>
-                                                    <h5>سامانه مدیریت منابع انسانی (ATS) سنجمان</h5>
-                                                    <h6>سنجمان</h6>
-                                                    <div class="date">
-                                                        <a class="btn_download" target="_blank"
-                                                           href="https://next.sanjeman.com/">
-                                                            <span><i class="fa fa-link"></i>Link</span>
-                                                        </a>
-                                                    </div>
-                                                </div>
-                                            </li>
-                                            <li class="event">
-                                                <div>
-                                                    <h5>ED فروشگاه اینترنتی ادبازار</h5>
-                                                    <h6>فریلنسر</h6>
-                                                    <div class="date">
-                                                        <a class="btn_download" target="_blank"
-                                                           href="https://edbazar.com/">
-                                                            <span><i class="fa fa-link"></i>Link</span>
-                                                        </a>
-                                                    </div>
-                                                </div>
-                                            </li>
-                                            <li class="event">
-                                                <div>
-                                                    <h5>موسسه آموزشی منظومه ایرانیان</h5>
-                                                    <h6>شرکت فناوری و مدیریت روز ایرانیان</h6>
-                                                    <div class="date">
-                                                        <a class="btn_download" target="_blank"
-                                                           href="https://manzoomeh.imtmc.co/">
-                                                            <span><i class="fa fa-link"></i>Link</span>
-                                                        </a>
-                                                    </div>
-                                                </div>
-                                            </li>
-                                           <li class="event">
-                                                <div>
-                                                    <h5>فروشگاه اینترنتی ازونجا</h5>
-                                                    <h6>ازونجا / یاری وی</h6>
-                                                    <div class="date">
-                                                        <a class="btn_download" target="_blank"
-                                                           href="https://azoonja.com/">
-                                                            <span><i class="fa fa-link"></i>Link</span>
-                                                        </a>
-                                                    </div>
-                                                </div>
-                                            </li>
-                                            <li class="event">
-                                                <div>
-                                                    <h5>شرکت فروشگاه های انکا</h5>
-                                                    <h6>شرکت فناوری و مدیریت روز ایرانیان</h6>
-                                                    <div class="date">
-                                                        <a target="_blank" href="https://etka-stores.imtmc.co/">
-                                                            <span><i class="fa fa-link"></i>Link</span>
-                                                        </a>
-                                                    </div>
-                                                </div>
-                                            </li>
-                                            <li class="event">
-                                                <div>
-                                                    <h5>شرکت فناوری و مدیریت روز ایرانیان(طراحی سایت)</h5>
-                                                    <h6>شرکت فناوری و مدیریت روز ایرانیان</h6>
-                                                    <div class="date">
-                                                        <a target="_blank" href="https://webdesign.imtmc.ir/">
-                                                            <span><i class="fa fa-link"></i>Test Link</span>
-                                                        </a>
-                                                    </div>
-                                                </div>
-                                            </li>
-                                            <li class="event">
-                                                <div>
-                                                    <h5>شرکت فناوری و مدیریت روز ایرانیان(سایت اصلی)</h5>
-                                                    <h6>شرکت فناوری و مدیریت روز ایرانیان</h6>
-                                                    <div class="date">
-                                                        <a href="#">
-                                                            <span><i class="fa fa-link"></i>Comming Soon</span>
-                                                        </a>
-                                                    </div>
-                                                </div>
-                                            </li>
-                                            <li class="event">
-                                                <div>
-                                                    <h5>شبکه خرید و فروش خودرو ( دریم خودرو )</h5>
-                                                    <h6>شرکت فناوری و مدیریت روز ایرانیان</h6>
-                                                    <div class="date">
-                                                        <a target="_blank" href="https://dreamkhodro-front.imtmc.co/">
-                                                            <span><i class="fa fa-link"></i>Link</span>
-                                                        </a>
-                                                    </div>
-                                                </div>
-                                            </li>
-                                            <li class="event">
-                                                <div>
-                                                    <h5>صفحه پلن های عضویت کارلنسر</h5>
-                                                    <h6>فریلنسر</h6>
-                                                    <div class="date">
-                                                        <a target="_blank" href="https://www.karlancer.com/plans">
-                                                            <span><i class="fa fa-link"></i>Link</span>
-                                                        </a>
-                                                    </div>
-                                                </div>
-                                            </li>
-                                            <li class="event">
-                                                <div>
-                                                    <h5>زتاطب</h5>
-                                                    <h6>شرکت فناوری و مدیریت روز ایرانیان</h6>
-                                                    <div class="date">
-                                                        <a target="_blank" href="https://zetateb.imtmc.co/">
-                                                            <span><i class="fa fa-link"></i>Link</span>
-                                                        </a>
-                                                    </div>
-                                                </div>
-                                            </li>
-                                            <li class="event">
-                                                <div>
-                                                    <h5>خدمات پزشکی آتلاین مدکام</h5>
-                                                    <h6>فریلنسر</h6>
-                                                    <div class="date">
-                                                        <a target="_blank" href="https://medcome.ir/">
-                                                            <span><i class="fa fa-link"></i>Link</span>
-                                                        </a>
-                                                    </div>
-                                                </div>
-                                            </li>
-                                        </ul>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-
-
-                        <div id="blog" class="tab-pane fade mCustomScrollbar _mCS_4 mCS-dir-rtl"
-                             data-mcs-theme="dark" style="">
-                            <div id="mCSB_4" class="mCustomScrollBox mCS-dark mCSB_vertical mCSB_inside"
-                                 style="max-height: none;" tabindex="0">
-                                <div id="mCSB_4_container" class="mCSB_container"
-                                     style="position:relative; top:0; left:0;" dir="rtl">
-                                    <div class="blog main-container">
-                                        <div class="details-row row-m-bttom">
-                                            <h3 class="row-heading">مهارت های اصلی</h3>
-                                            <ul class="skill-list  clearfix">
-                                                <li>
-                                                    <h4>JavaScript</h4>
-                                                    <span class="percent">85%</span>
-                                                    <div class="skill-bar">
-                                                        <div class="inner-prcnt" style="width: 65%"></div>
-                                                    </div>
-                                                </li>
-                                                <li>
-                                                    <h4>TypeScript</h4>
-                                                    <span class="percent">75%</span>
-                                                    <div class="skill-bar">
-                                                        <div class="inner-prcnt" style="width: 65%"></div>
-                                                    </div>
-                                                </li>
-                                                <li>
-                                                    <h4>Vue / Nuxt</h4>
-                                                    <span class="percent">88%</span>
-                                                    <div class="skill-bar">
-                                                        <div class="inner-prcnt" style="width: 80%"></div>
-                                                    </div>
-                                                </li>
-                                                <li>
-                                                    <h4>Html 5 / Css</h4>
-                                                    <span class="percent">85%</span>
-                                                    <div class="skill-bar">
-                                                        <div class="inner-prcnt" style="width: 85%"></div>
-                                                    </div>
-                                                </li>
-                                                <li>
-                                                    <h4>Pinia / Vuex</h4>
-                                                    <span class="percent">80%</span>
-                                                    <div class="skill-bar">
-                                                        <div class="inner-prcnt" style="width: 80%"></div>
-                                                    </div>
-                                                </li>
-                                            </ul>
-                                        </div>
-
-                                        <div class="details-row row-m-bttom">
-                                            <h3 class="row-heading">سایر مهارت ها</h3>
-                                            <div class="skill_list" id="skills">
-
-                                            </div>
-                                            <div class="spacer"></div>
-
-                                        </div>
-                                    </div>
-                                </div>
-                                <div id="mCSB_4_scrollbar_vertical"
-                                     class="mCSB_scrollTools mCSB_4_scrollbar mCS-dark mCSB_scrollTools_vertical"
-                                     style="display: block;">
-                                    <div class="mCSB_draggerContainer">
-                                        <div id="mCSB_4_dragger_vertical" class="mCSB_dragger"
-                                             style="position: absolute; min-height: 30px; top: 0px; display: block; height: 222px;">
-                                            <div class="mCSB_dragger_bar" style="line-height: 30px;"></div>
-                                        </div>
-                                        <div class="mCSB_draggerRail"></div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-
-
-                        <div id="contact" class="tab-pane fade mCustomScrollbar _mCS_5 mCS-dir-rtl mCS_no_scrollbar"
-                             data-mcs-theme="dark" style="">
-                            <div id="mCSB_5" class="mCustomScrollBox mCS-dark mCSB_vertical mCSB_inside" tabindex="0">
-                                <div id="mCSB_5_container" class="mCSB_container mCS_y_hidden mCS_no_scrollbar_y"
-                                     style="position: relative; top: 0px; left: 0px;" dir="rtl">
-                                    <div class="contact main-container">
-                                        <div class="details-row row-m-bttom">
-                                            <h3 class="row-heading">اطلاعات تماس</h3>
-                                            <ul class="contact-list  clearfix">
-                                                <li class="col-12">
-                                                    <div class="contact_item">
-                                                        <i class="fa fa-map-marker" aria-hidden="true"></i>
-                                                        <div class="text-c">
-                                                            <h5>آدرس </h5>
-                                                            <p>ایران ، تهران</p>
-                                                        </div>
-                                                    </div>
-                                                </li>
-                                                <li class="col-12 pad-l-0">
-                                                    <div class="contact_item">
-                                                        <a style="display:flex; width: 100%; height: 100%;" href="tel:09395633423">
-                                                         <i class="fa fa-phone" aria-hidden="true"></i>
-                                                        <div class="text-c">
-                                                            <h5>تلفن</h5>
-                                                            <p>09395633423</p>
-                                                        </div>
-                                                        </a>
-                                                    </div>
-                                                </li>
-                                                <li class="col-12 npr pad-l-0">
-                                                    <div class="contact_item">
-                                                        <a style="display:flex; width: 100%; height: 100%;" href="mailto:sajjad78kazery@gmail.com">
-                                                            <i class="fa fa-envelope" aria-hidden="true"></i>
-                                                            <div class="text-c">
-                                                                <h5>ایمیل</h5>
-                                                                <p>sajjad78kazery@gmail.com</p>
-                                                            </div>
-                                                        </a>
-                                                    </div>
-                                                </li>
-                                            </ul>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div id="mCSB_5_scrollbar_vertical"
-                                     class="mCSB_scrollTools mCSB_5_scrollbar mCS-dark mCSB_scrollTools_vertical"
-                                     style="display: none;">
-                                    <div class="mCSB_draggerContainer">
-                                        <div id="mCSB_5_dragger_vertical" class="mCSB_dragger"
-                                             style="position: absolute; min-height: 30px; top: 0px; display: block; height: 258px;">
-                                            <div class="mCSB_dragger_bar" style="line-height: 30px;"></div>
-                                        </div>
-                                        <div class="mCSB_draggerRail"></div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-
-                    </div>
-
-                </div>
-            </div>
+            </article>
+            <article>
+                <header><h3>Frontend &amp; UI/UX Developer</h3>
+                    <time>May 2024 – Aug 2024</time>
+                </header>
+                <p class="co">Robohealthy, Dubai, UAE<span>Remote</span></p>
+                <ul>
+                    <li>Developed a mobile-first web application and shipped it as native Android and iOS apps using
+                        Capacitor.
+                    </li>
+                    <li>Delivered the same product as an installable Progressive Web App (PWA).</li>
+                    <li>Redesigned the company’s corporate website with WordPress.</li>
+                </ul>
+            </article>
+            <article>
+                <header><h3>Frontend Team Lead</h3>
+                    <time>May 2024 – Aug 2024</time>
+                </header>
+                <p class="co">FarsiOTC, Tehran, Iran<span>Remote, part time</span></p>
+                <ul>
+                    <li>Led frontend development for OTC trading platform.</li>
+                    <li>Architected scalable UI structure and component system.</li>
+                    <li>Coordinated development efforts across team members.</li>
+                </ul>
+            </article>
+            <article>
+                <header><h3>Senior Frontend Developer</h3>
+                    <time>Sep 2023 – Feb 2024</time>
+                </header>
+                <p class="co">Yariway, Tehran, Iran<span>Remote, part time</span></p>
+                <ul>
+                    <li>Built modular frontend systems for scalable web applications.</li>
+                    <li>Collaborated with backend teams to design efficient API integrations.</li>
+                    <li>Delivered high-quality UI for production environments.</li>
+                </ul>
+            </article>
+            <article>
+                <header><h3>Frontend Developer</h3>
+                    <time>Mar 2022 – Oct 2026</time>
+                </header>
+                <p class="co">Sanjeman, Tehran, Iran<span>Remote, part time</span></p>
+                <ul>
+                    <li>Developed scalable frontend applications using React.js.</li>
+                    <li>Built Chrome Extensions to enhance product functionality and user workflows.</li>
+                    <li>Improved performance and reduced load times through optimization.</li>
+                    <li>Integrated REST APIs in collaboration with backend team.</li>
+                    <li>Created reusable components to improve maintainability and scalability.</li>
+                </ul>
+            </article>
+            <article>
+                <header><h3>Frontend Developer</h3>
+                    <time>Aug 2021 – Apr 2024</time>
+                </header>
+                <p class="co">IMTMC, Tehran, Iran</p>
+                <ul>
+                    <li>Developed scalable CRM, eCommerce, and content platforms (catalog &amp; blog).</li>
+                    <li>Built medical web applications with focus on usability and accessibility.</li>
+                    <li>Integrated REST APIs and optimized data flow between frontend and backend.</li>
+                    <li>Improved performance and reduced load times through UI optimization.</li>
+                    <li>Designed reusable, modular components for scalable architecture.</li>
+                </ul>
+            </article>
+            <article>
+                <header><h3>Frontend Developer</h3>
+                    <time>Dec 2019 – Jun 2021</time>
+                </header>
+                <p class="co">Arka, Mashhad, Iran</p>
+                <ul>
+                    <li>Developed systems to manage customer data, workflows, and business operations.</li>
+                </ul>
+            </article>
         </div>
-    </div>
-</section>
-
-<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js" integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/js/bootstrap.min.js" integrity="sha512-WW8/jxkELe2CAiE4LvQfwm1rajOS8PHasCCx+knHG0gBHt8EXxS6T6tJRTGuDQVnluuAvMxWF4j8SNFDKceLFg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
-<script>
-    $('.content .side-menu li').click(function () {
-        $("html, body").animate({scrollTop: $('.details-wrapper').offset().top}, 300);
-    })
-
-
-    $(function (){
-        const skills = [ 'Vue-Router' , 'Restful-Api' , 'OpenApi' , 'Vuetify' , 'Quasar' , 'Bootstrap' , 'Tailwind' , 'Git' , 'PWA' , 'SPA' , 'Scss' , 'Sass' , 'jQuery' , 'jQuery-Ui' , 'jQuery-Mobile'];
-        skills.forEach((item)=>{
-            let str = `<div class="skill_item"><i class="fa fa-flag"></i><span>${item}</span></div>`;
-            document.getElementById('skills').innerHTML = document.getElementById('skills').innerHTML + str;
-        })
-    })
-</script>
-<!--<script src="https://netita.ir/html/mike/js/jquery.mixitup.js"></script>-->
-<!--<script src="https://netita.ir/html/mike/js/jquery.mCustomScrollbar.min.js"></script>-->
-
+    </section>
+    <section id="skills"><h2>Technical skills</h2>
+        <dl>
+            <dt>Languages</dt>
+            <dd>JavaScript (ES6+), TypeScript, C/C++</dd>
+            <dt>Frontend</dt>
+            <dd>Vue 3, Nuxt.js (2 &amp; 3), React.js, Next.js, Capacitor, PWA, jQuery</dd>
+            <dt>State &amp; data</dt>
+            <dd>Vuex, Pinia, React Query, REST APIs, WebSockets, OpenAPI, SSE</dd>
+            <dt>Styling &amp; UI</dt>
+            <dd>HTML5, CSS3, Tailwind CSS, SCSS, Vuetify, Bootstrap</dd>
+            <dt>Tools</dt>
+            <dd>Git, GitLab, Jira, Figma, Docker, Capacitor</dd>
+            <dt>Additional</dt>
+            <dd>Node.js (Basic), Laravel (Intermediate), WordPress, Performance Optimization, Responsive Design, UI/UX
+                Collaboration
+            </dd>
+        </dl>
+    </section>
+    <section id="projects"><h2>Selected projects</h2>
+        <div class="projects">
+            <article><h3>Sarmayex Exchange Platform</h3>
+                <p>Crypto trading platform with real-time data and user dashboards</p>
+                <p class="tech">Nuxt.js, Vue.js</p></article>
+            <article><h3>Robohealthy (UAE)</h3>
+                <p>Healthcare platform for digital medical services</p>
+                <p class="tech">Nuxt.js, Vue.js, Capacitor, PWA, WordPress</p></article>
+            <article><h3>Yariway</h3>
+                <p>Psychological care platform and online psychological sessions for users</p>
+                <p class="tech">React.js</p></article>
+            <article><h3>Multiple production platforms</h3>
+                <p>Including e-commerce, ATS systems, and corporate websites</p>
+                <p class="tech">Vue.js, React.js, Next.js, jQuery</p></article>
+        </div>
+    </section>
+    <section id="education"><h2>Education</h2>
+        <div>
+            <article>
+                <header><h3>Ph.D. Software (Algorithms)</h3>
+                    <time>2026 – Present</time>
+                </header>
+                <p class="co">Islamic Azad University</p></article>
+            <article>
+                <header><h3>MSc Software Engineering</h3>
+                    <time>2022 – 2025</time>
+                </header>
+                <p class="co">Payam Noor University</p></article>
+            <article>
+                <header><h3>BSc Computer Engineering</h3>
+                    <time>2018 – 2021</time>
+                </header>
+                <p class="co">Payam Noor University</p></article>
+        </div>
+    </section>
+    <section id="language"><h2>Languages</h2>
+        <p>Persian, English</p></section>
+    <footer>Sajjad Gazeri, Tehran, Iran</footer>
+</main>
 </body>
 </html>
